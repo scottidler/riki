@@ -13,7 +13,7 @@ tasks:
         echo "=== whitespace not on PATH; installing tatari-tv/whitespace v0.3.0 ==="
         cargo install --locked --git https://github.com/tatari-tv/whitespace --tag v0.3.0
       fi
-      whitespace -r
+      whitespace -r --check
       echo ""
       echo "=== Deny _variable binding pattern ==="
       if grep -rn --include='*.rs' -P '(\blet\s+(mut\s+)?|[(,]\s*|\|\s*|\bfor\s+)_[a-zA-Z]' core/src server/src; then
