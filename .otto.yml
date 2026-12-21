@@ -10,8 +10,8 @@ tasks:
     bash: |
       # rust-ci.yml@v1 installs otto but not whitespace (exit 127 on the runner)
       if ! command -v whitespace >/dev/null; then
-        echo "=== whitespace not on PATH; installing scottidler/whitespace v0.1.2 ==="
-        cargo install --locked --git https://github.com/scottidler/whitespace --tag v0.1.2
+        echo "=== whitespace not on PATH; installing tatari-tv/whitespace v0.3.0 ==="
+        cargo install --locked --git https://github.com/tatari-tv/whitespace --tag v0.3.0
       fi
       whitespace -r
       echo ""
